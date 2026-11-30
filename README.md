@@ -94,7 +94,7 @@ I'm a **Data Analyst & ML explorer based in Bangalore, India**. I can teach your
 
 <img src="https://streak-stats.demolab.com?user=junaaaak&theme=tokyonight&hide_border=true&background=0d1117" height="165" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=junaaaak&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" alt="contribution graph" />
+<img src="https://ghchart.rshah.org/7aa2f7/junaaaak" width="100%" alt="contribution graph" />
 
 </div>
 
