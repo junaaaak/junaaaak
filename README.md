@@ -74,12 +74,14 @@ I'm a **Data Analyst & ML explorer based in Bangalore, India**. I can teach your
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🛡️ [**Prompt Injection Defence Shootout**](https://github.com/junaaaak/prompt-injection-defence-shootout) | Six prompt injection defences tested on a local document-QA assistant, scored on attack success rate and helpfulness | Python, Ollama, Llama 3.2, Qwen2.5 |
+| 💳 [**Fraud Detection MLOps**](https://github.com/junaaaak/Fraud-Detection-MLOps) | Real-time banking fraud pipeline with data validation, behavioural features, a random forest scorer and a monitoring dashboard | Python, scikit-learn, SQLite, Streamlit |
+| 🧪 [**FAQ Hallucination Eval**](https://github.com/junaaaak/faq-hallucination-eval) | Measures how often small LLMs hallucinate in a college FAQ bot, with half the questions unanswerable | Python, Ollama, Streamlit |
+| 🗃️ [**Text-to-SQL Evaluator**](https://github.com/junaaaak/text-to-sql-evaluator) | Text-to-SQL chatbot plus an execution-accuracy benchmark of local LLMs across 3 prompt styles | Python, SQLite, Ollama, Streamlit |
+| ⚡ [**Gemini Model Showdown**](https://github.com/junaaaak/gemini-model-showdown) | Benchmarks Gemini models on accuracy, latency and cost per 1,000 queries to find the cheapest one that hits a target | Python, Gemini API, Pandas, Streamlit |
+| 🤖 [**Datatron**](https://github.com/junaaaak/datatron) | Interactive scroll story about what data does, with hands-on AI labs | HTML, CSS, JavaScript |
+| 📉 [**Customer Churn Prediction**](https://github.com/junaaaak/predicting-customer-churn) | Soft-voting ensemble of XGBoost, LightGBM and Random Forest for churn prediction | Python, XGBoost, LightGBM |
 | 🌱 [**Plant Disease Detection (IEEE)**](https://doi.org/10.1109/ICTCT69201.2025.00070) | Early plant disease detection using IoT sensors + ML | IoT, ML |
-| 🦠 [**Malaria Parasite Analysis**](https://drive.google.com/file/d/1sEgYhgtKVVu9CAReyfGh2DtTImLIgtWY/view?usp=sharing) | HSV-based detection and life-stage classification of *Plasmodium* | Python, OpenCV, Fiji |
-| 🎬 [**IMDB Sentiment with LSTM**](https://github.com/junaaaak/imdb_lstm) | Compares LSTM vs. bidirectional LSTM for review sentiment | TensorFlow, Keras |
-| 🍔 [**Swiggy EDA**](https://github.com/junaaaak/swiggyEDA) | Ratings, delivery times, cuisines and discounts, explored | Pandas, Seaborn |
-| 👥 [**HR Analytics Dashboard**](https://github.com/junaaaak/hr_dataset_excel) | Interactive dashboard over ~1,600 global HR records | Excel |
-| 📅 [**C Attendance Companion**](https://github.com/junaaaak/C-Attendance-Companion-Code) | Tracks attendance and the classes needed to hit a target | C |
 
 <p align="center"><a href="https://www.vishaljunakdas.in/projects"><b>➡️ See all projects on my website</b></a></p>
 
